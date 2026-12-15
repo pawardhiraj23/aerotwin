@@ -17,4 +17,25 @@
 .green { color: #22c55e; } .blue { color: #60a5fa; } .orange { color: #f59e0b; }
 .controls-box { background: #0f172a; padding: 12px; border-radius: 8px; margin-top: 14px; font-size: 13px; line-height: 1.7; }
 .note { background: #0f172a; padding: 12px; border-radius: 8px; font-size: 13px; line-height: 1.45; margin-top: 14px; color: #cbd5e1; }
-/* AeroTwin project updated today - fixed UI and improved dashboard design */
+/* AeroTwin Dashboard - New UI Improvements */
+.dashboard-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn-primary {
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}/* AeroTwin project updated today - fixed UI and improved dashboard design */
