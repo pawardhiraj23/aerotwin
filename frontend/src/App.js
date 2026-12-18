@@ -32,12 +32,12 @@ function App() {
             <ambientLight intensity={0.6} />
             <directionalLight position={[5, 5, 5]} intensity={1.3} castShadow />
             <Suspense fallback={<Html center>Loading...</Html>}>
-              <TurbineBlade autoRotate={autoRotate} showWireframe={wireframe} onHover={setHovered} bladeColor={bladeColor} speed={speed} bladeScale={bladeScale} temperature={temperature} exploded={exploded} />
+              <TurbineBlade autoRotate={autoRotate} rotationSpeed={speed} showWireframe={wireframe} onHover={setHovered} bladeColor={bladeColor} speed={speed} bladeScale={bladeScale} temperature={temperature} exploded={exploded} />
               <Environment preset="city" />
             </Suspense>
             <Grid infiniteGrid sectionColor="#334155" fadeDistance={15} />
             <ContactShadows position={[0, -2.4, 0]} opacity={0.5} blur={2.5} />
-            <OrbitControls enablePan enableZoom enableRotate />
+            {/* <OrbitControls enablePan enableZoom enableRotate /> */}
           </Canvas>
           <div className="canvas-label">{hovered ? '👆 Blade var Click kar - Udel!' : '🖱️ Mouse ne firva | Scroll ne Zoom kara'}</div>
         </div>
@@ -61,7 +61,7 @@ function App() {
             <button className="btn" onClick={() => setCamPos([0,5,0.1])}>Top</button>{' '}
             <button className="btn" onClick={() => setCamPos([5,0,0])}>Side</button>
           </div>
-          <div className="note"><b>Status:</b><br />Color: {bladeColor}<br />Temp: {temperature}°C - {temperature>66?'🔴 Garam!':temperature>33?'🟡 Madhyam':'🔵 Thand'}</div>
+          <div className="note"><b>Status:</b><br />Color: {bladeColor}<br />Temp: {temperature}°C - {temperature>66?'🔴 Garamnpm install!':temperature>33?'🟡 Madhyam':'🔵 Thand'}</div>
         </div>
       </div>
     </div>
