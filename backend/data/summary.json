@@ -1,0 +1,60 @@
+{
+    "project": "AeroTwin",
+    "week": 2,
+    "task": "Collocation Points Generation",
+    "config": {
+        "x_min": 0.0,
+        "x_max": 1.0,
+        "y_min": 0.0,
+        "y_max": 1.0,
+        "z_min": 0.0,
+        "z_max": 0.2,
+        "t_min": 0.0,
+        "t_max": 10.0,
+        "alpha": 0.01,
+        "T_hot": 100.0,
+        "T_cool": 30.0,
+        "T_initial": 25.0,
+        "n_collocation": 5000,
+        "n_boundary": 1000,
+        "n_initial": 500,
+        "n_sensor": 50,
+        "sampling_method": "latin_hypercube",
+        "seed": 42,
+        "output_dir": "data",
+        "save_csv": true,
+        "save_plot": true,
+        "save_json": true
+    },
+    "counts": {
+        "Collocation": 5000,
+        "Boundary": 1000,
+        "Initial": 500,
+        "Sensor": 50
+    },
+    "total_points": 6550,
+    "collocation_mean": [
+        0.49999912247263467,
+        0.4999990384719542,
+        0.1000002602934781,
+        5.0000105989363055
+    ],
+    "collocation_std": [
+        0.28867406174692894,
+        0.28867429896452435,
+        0.05773507715698162,
+        2.8867515441147615
+    ],
+    "collocation_min": [
+        0.00015479120971119268,
+        1.3961219874246123e-05,
+        3.25373701103371e-05,
+        0.0011628793316858814
+    ],
+    "collocation_max": [
+        0.9999230460101071,
+        0.999922865050297,
+        0.19999740559761228,
+        9.999070827733712
+    ]
+}

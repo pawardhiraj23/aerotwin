@@ -101,4 +101,4 @@ function TurbineBlade({ autoRotate, showWireframe, onHover, bladeColor, speed, b
     </group>
   )
 }
-export default TurbineBlade
+export default TurbineBlade 

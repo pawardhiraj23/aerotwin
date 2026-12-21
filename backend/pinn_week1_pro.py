@@ -1,18 +1,3 @@
-"""
-
- AeroTwin - Week 1 | PROFESSIONAL PINN - Heat Equation
- Project: Physics-Informed Neural Networks (PINNs)
- Module: Mathematical Modeling - 2D Transient Heat Conduction
- Author: AeroTwin Team | Infotact Solutions
- Version: 1.0.0 - Week 1 Professional Build
-
- PDE: ∂T/∂t = α * ( ∂²T/∂x² + ∂²T/∂y² )
- Domain: x ∈ [0,1], y ∈ [0,1], t ∈ [0,1]
- IC: T(x,y,0) = sin(πx) * sin(πy)
- BC: T = 0 on all boundaries (Dirichlet)
- Analytical: T = sin(πx)*sin(πy)*exp(-2π²αt)
-
-"""
 
 import os
 import time
@@ -248,7 +233,6 @@ def plot_results(history, pred_grid, true_grid, X, Y, cfg=CFG):
     print(f"\n🖼️  Plot Saved: {save_path}")
     return save_path
 
-# ===============================================================
 # 7. MAIN
 # ===============================================================
 def main():
@@ -276,12 +260,7 @@ def main():
     }
     with open(os.path.join(CFG.SAVE_DIR, "week1_report.json"), "w") as f:
         json.dump(report, f, indent=2)
-    print(f"\n🎉 WEEK 1 COMPLETE!")
-    print(f"📁 Outputs: {CFG.SAVE_DIR}/")
-    print(f"   - heat_pinn_week1.pt (Model)")
-    print(f"   - week1_heatmap.png (Graph)")
-    print(f"   - week1_report.json (Report)")
-    print(f"\n👉 Next: Week 2 - Physics Loss + DeepXDE + Collocation Points")
+    
 
 if __name__ == "__main__":
     main()
