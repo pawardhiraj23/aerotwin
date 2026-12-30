@@ -1,0 +1,9 @@
+{
+  "project": "AeroTwin",
+  "week": 3,
+  "alpha_true": 0.1,
+  "alpha_pred": 0.03273632377386093,
+  "error_pct": 67.26,
+  "status": "NEEDS_TUNING",
+  "training_time_sec": 278.3
+}
